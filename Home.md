@@ -18,7 +18,7 @@ By [Li Yihan](https://github.com/liyihann), [Cao Zixuan](https://github.com/caoz
 
   （开发者、测试者视角，React的module structure model）
 
-## Module Structure Model
+ -  Module Structure Model
 
  - Source code structure
 
