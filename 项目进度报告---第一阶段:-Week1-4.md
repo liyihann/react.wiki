@@ -12,7 +12,7 @@
 ## 本阶段工作总结
 ### 总体项目规划
 #### 时间轴
-![timeline](https://i.imgur.com/0AW6VPX.png)
+![timeline](https://i.imgur.com/HlHgCR9.png)
 #### 协作工具
 - [Github Project](https://github.com/liyihann/react/projects/2)
 - [Github Wiki](https://github.com/liyihann/react/wiki)
