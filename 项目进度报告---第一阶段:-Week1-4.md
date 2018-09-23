@@ -12,8 +12,7 @@
 ## 本阶段工作总结
 ### 总体项目规划
 #### 时间轴
-
-
+![timeline](https://i.imgur.com/0AW6VPX.png)
 #### 协作工具
 - [Github Project](https://github.com/liyihann/react/projects/2)
 - [Github Wiki](https://github.com/liyihann/react/wiki)
@@ -66,8 +65,26 @@
 - 李亦涵、蔡鸿阳完成Evolution部分
 ### 本阶段学习成果
 
-#### React简介及特性
+#### React简介
+- React 的提出  
+于2014年Facebook举办的F8大会上首次提出，此届的主题为“Rethinking Web App Development at Facebook”。
+基于HTML的前端开发框架正变得越来越复杂，传统的方式在解决服务器、用户输入的交互数据动态反应到用户界面的时候，代码量变得越来越大，越来越难以维护。  
+Google开发的前端框架AngularJS
+将对DOM的直接操作释放，通过Directive实现复杂的DOM修改。但是其本身存在问题，第一，其整体作为一个MVVM框架显得过重，不适用于那些对于性能要求过重的站点，例如移动端的Web站；第二，其UI组件的封装相对复杂，不利于重用。
+- 关于React  
+React巧妙地解决了AngularJS存在的问题。需要注意的是：  
+    1. React不是一个完整的MVC、MVVM框架，只负责View层。React的开发团队认为MVC开发模式并不适用于某些的场景，因而有了围绕React的一系列理念——例如，flush和routine。
+    2. React跟Web Components不冲突。
+    3. React的特点就是“轻”，归功于Virtual DOM和数据单向绑定。
+    4. 提供了组件化的开发思路，组件是高度可重用的。
+- React的应用场景  
+    1. 复杂场景下的高性能。
+    2. 重用组件库，组件组合。
 #### Demo展示
+- Demo1
+- Demo2
+- Demo3
+- Demo4
 #### 心得体会
 - 选择React的原因：
     1. React是由Facebook开源的，用于构建UI的JS库，是当下十分流行的前端框架。恢复React项目的软件结构，了解和学习React源码，对于我们学习前端知识，掌握流行的软件开发技能，具有重要意义。
