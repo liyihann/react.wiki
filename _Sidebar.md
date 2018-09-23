@@ -1,2 +1,0 @@
-## [SA](https://github.com/liyihann/react/wiki)
-## [Progress Report](https://github.com/liyihann/react/wiki/%E9%A1%B9%E7%9B%AE%E8%BF%9B%E5%BA%A6%E6%8A%A5%E5%91%8A%EF%BC%9A%E7%AC%AC%E4%B8%80%E9%98%B6%E6%AE%B5)
