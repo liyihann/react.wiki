@@ -57,14 +57,13 @@
 ### 任务分配
 #### 本阶段任务分配
 *本阶段应完成SA文档总体规划，并大致了解项目*
-- 李亦涵、蔡鸿阳完成报告大纲
+- 李亦涵、蔡鸿阳完成SA文档大纲
 - 曹子轩、张大珂学习React项目源码
 #### 下一阶段任务分配
 *本阶段应完成SA文档Introduction及Evolution部分*
 - 曹子轩、张大珂完成Introduction部分
 - 李亦涵、蔡鸿阳完成Evolution部分
 ### 本阶段学习成果
-
 #### React简介
 - React 的提出  
 于2014年Facebook举办的F8大会上首次提出，此届的主题为“Rethinking Web App Development at Facebook”。
