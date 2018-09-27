@@ -31,8 +31,14 @@
 
 ## scripts
 该文件夹存放的是 React 提供的额外功能的实现文件。
+- **babel**
+  提供了额外的功能，包含三个文件 transform-object-assign-require.js，transform-prevent-infinite-loops.js，wrap-warning-with-env-check.js。
+- **bench**
+  用于进行基准测试。
+- **circleci**
+  包含一系列 Linux/Unix 脚本文件 (.sh)，提供 build、检查证书、检查模块、测试出错信息打印等功能。
 - **error-codes**
-  该文件夹是 **Error Code System**, 旨在生成阶段 (production) 中提供 Debugging 支持，用于替代 React 在 development 阶段提供的带错误 ID 的错误信息（因为在生产阶段传递完整错误信息代价大）。在这之前，在 build-time 阶段，是没有报错的。通过这个功能，在生成阶段，React 抛出的错误包括 URL 和错误 ID。
+  这是 **Error Code System**, 旨在生成阶段 (production) 中提供 Debugging 支持，用于替代 React 在 development 阶段提供的带错误 ID 的错误信息（因为在生产阶段传递完整错误信息代价大）。在这之前，在 build-time 阶段，是没有报错的。通过这个功能，在生成阶段，React 抛出的错误包括 URL 和错误 ID。
   - \_\_tests__
   - README.md
   - Type.js
@@ -45,3 +51,22 @@
   - invertObject.js
   - replace-invariant-error-codes.js
     该文件是一个 Babel 传递，用来将错误信息重写为用于生成（为了缩小体积）的错误 ID。
+- **eslint-rules**
+  这是一个假的 npm 包，允许我们将其视作 `eslint-plugin`。
+- **eslint**
+- **facts-tracker**
+- **flow**
+- **git**
+- **jest**
+- **perf-counters**
+  与 Linux 的 perf 事件计数器的轻量级的绑定。
+- **prettier**
+- **print-warnings**
+  该脚本用来提取来自函数调用 `warning()` 的信息，这些信息不会被任何源程序或者构造过程替换。这么做是为了能够在我们的内部仓库有这些信息的一份拷贝，并且可以定位他们中间意外的改变。
+- **release**
+  发布过程使用了两个脚本—— build 和  publish。
+  1. build 脚本的工作比较复杂，包括检查 CI、运行自动检测、打包等等，然后打印人工校验指令。
+  2. publish 脚本然后将构造好的程序发布到 npm 并且推到 GitHub。
+- **rollup**
+- **shared**
+- **tasks**
