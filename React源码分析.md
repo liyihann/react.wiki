@@ -14,7 +14,7 @@
 
 ## packages
 该目录存放react仓库元数据（类似于`package.json`文件）。React组件主代码以及一些可独立使用的开源组件代码
-- **React** ：React核心组件代码，只包含最核心的必需功能。（经常需要和用于web的``react-dom``、 用于原生环境的`react-native` 一起使用）
+- **react** ：React核心组件代码，只包含最核心的必需功能。（经常需要和用于web的``react-dom``、 用于原生环境的`react-native` 一起使用）
 - **create-subscription** 用于React组件内部订阅外部数据源的工具
 - **events** React的合成事件系统相关代码。（与渲染器renderer无关，经常和dom、native一起使用）
   React自己实现了一套高效的事件注册，存储，分发和重用逻辑，在DOM事件体系基础上做了很大改进，减少了内存消耗，简化了事件逻辑，并最大化的解决了IE等浏览器的不兼容问题。与DOM事件体系相比，它有如下特点
