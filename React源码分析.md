@@ -28,3 +28,20 @@
   如果需要在多个模块之间共享部分的代码，将所需共享的代码存放于一个名为`shared`的文件夹，`shared`文件夹位于所有依赖于它的模块的父级。
   例如,`src/renderers/dom/client`和`src/renderers/dom/server`共享的代码位于`src/renderers/dom/shared`。
   同样的, 如果`src/renderers/dom/client`需要和`src/renderers/native`共享部分代码, 则这部分代码存放于 `src/renderers/shared`中。
+
+## packages
+该文件夹存放的是 React 提供的额外功能的实现文件。
+- **error-codes**
+  该文件夹是 **Error Code System**, 旨在生成阶段 (production) 中提供 Debugging 支持，用于替代 React 在 development 阶段提供的带错误 ID 的错误信息（因为在生产阶段传递完整错误信息代价大）。在这之前，在 build-time 阶段，是没有报错的。通过这个功能，在生成阶段，React 抛出的错误包括 URL 和错误 ID。
+  - \_\_tests__
+  - README.md
+  - Type.js
+  - codes.json
+    该文件包含从错误 ID 到错误信息的映射。
+    该文件由 Gulp plugin 生成，被 Babel plugin 和 error decoder page 使用。
+    该文件是 append-only 的，其代码不能被更改或移除。
+  - extract-error.js
+    该文件是 node 脚本文件，可以 traverses our codebase （不知道这里怎么翻译）并且更新 codes.json 文件。
+  - invertObject.js
+  - replace-invariant-error-codes.js
+    该文件是一个 Babel 传递，用来将错误信息重写为用于生成（为了缩小体积）的错误 ID。
