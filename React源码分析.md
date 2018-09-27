@@ -16,7 +16,7 @@
 该目录存放react仓库元数据（类似于`package.json`文件）。React组件主代码以及一些可独立使用的开源组件代码
 - **React** ：React核心组件代码，只包含最核心的必需功能。（经常需要和用于web的``react-dom``、 用于原生环境的`react-native` 一起使用）
 - **create-subscription** 用于React组件内部订阅外部数据源的工具
-- **Event System ** React的合成事件系统。（与渲染器renderer无关，经常和dom、native一起使用）
+- **events** React的合成事件系统相关代码。（与渲染器renderer无关，经常和dom、native一起使用）
   React自己实现了一套高效的事件注册，存储，分发和重用逻辑，在DOM事件体系基础上做了很大改进，减少了内存消耗，简化了事件逻辑，并最大化的解决了IE等浏览器的不兼容问题。与DOM事件体系相比，它有如下特点
   1. React组件上声明的事件最终绑定到了document这个DOM节点上，而不是React组件对应的DOM节点。故只有document这个节点上面才绑定了DOM原生事件，其他节点没有绑定事件。这样简化了DOM原生事件，减少了内存开销
   2. React以队列的方式，从触发事件的组件向父组件回溯，调用它们在JSX中声明的callback。也就是React自身实现了一套事件冒泡机制。我们没办法用event.stopPropagation()来停止事件传播，应该使用event.preventDefault()
@@ -26,5 +26,5 @@
 - **simple-cache-provider** 为React应用提供缓存的组件（未最终发布，版本不稳定）
 - **shared** 公共代码
   如果需要在多个模块之间共享部分的代码，将所需共享的代码存放于一个名为`shared`的文件夹，`shared`文件夹位于所有依赖于它的模块的父级。
-  例如, [`src/renderers/dom/client`](https://github.com/facebook/react/tree/master/src/renderers/dom/client) 和 [`src/renderers/dom/server`](https://github.com/facebook/react/tree/master/src/renderers/dom/server) 共享的代码位于 [`src/renderers/dom/shared`](https://github.com/facebook/react/tree/master/src/renderers/dom/shared).
-  同样的, 如果 [`src/renderers/dom/client`](https://github.com/facebook/react/tree/master/src/renderers/dom/client)需要和 [`src/renderers/native`](https://github.com/facebook/react/tree/master/src/renderers/native)共享部分代码, 则这部分代码存放于 [`src/renderers/shared`](https://github.com/facebook/react/tree/master/src/renderers/shared)中.
+  例如,`src/renderers/dom/client`和`src/renderers/dom/server`共享的代码位于`src/renderers/dom/shared`。
+  同样的, 如果`src/renderers/dom/client`需要和`src/renderers/native`共享部分代码, 则这部分代码存放于 `src/renderers/shared`中。
