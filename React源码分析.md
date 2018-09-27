@@ -29,7 +29,7 @@
   例如,`src/renderers/dom/client`和`src/renderers/dom/server`共享的代码位于`src/renderers/dom/shared`。
   同样的, 如果`src/renderers/dom/client`需要和`src/renderers/native`共享部分代码, 则这部分代码存放于 `src/renderers/shared`中。
 
-## packages
+## scripts
 该文件夹存放的是 React 提供的额外功能的实现文件。
 - **error-codes**
   该文件夹是 **Error Code System**, 旨在生成阶段 (production) 中提供 Debugging 支持，用于替代 React 在 development 阶段提供的带错误 ID 的错误信息（因为在生产阶段传递完整错误信息代价大）。在这之前，在 build-time 阶段，是没有报错的。通过这个功能，在生成阶段，React 抛出的错误包括 URL 和错误 ID。
