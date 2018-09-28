@@ -33,9 +33,9 @@
 - **react-is**  这个包用于测试元素是否为特定的react元素类型。
 - **react-reconciler** 这是一个实验包，用于创造一般的react渲染器。（接口尚不稳定，使用时风险自行承担）
 - **react-renderer** 
-  - react-native-renderer
-  - react-noop-renderer  此包是用来debug Fiber的，不能直接使用。
-  - react-test-renderer  此包提供了实验性的react渲染器，不依靠dom或者本地移动环境就能渲染react组成部分来净化js对象。使用这个包，不需要浏览器或者jsdom，就能方便获得用react dom或native渲染的dom tree的快照。
+  - **react-native-renderer**
+  - **react-noop-renderer**  此包是用来debug Fiber的，不能直接使用。
+  - **react-test-renderer**  此包提供了实验性的react渲染器，不依靠dom或者本地移动环境就能渲染react组成部分来净化js对象。使用这个包，不需要浏览器或者jsdom，就能方便获得用react dom或native渲染的dom tree的快照。
 
 ## scripts
 该文件夹存放的是 React 提供的额外功能的实现文件。
