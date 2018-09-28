@@ -28,6 +28,14 @@
   如果需要在多个模块之间共享部分的代码，将所需共享的代码存放于一个名为`shared`的文件夹，`shared`文件夹位于所有依赖于它的模块的父级。
   例如,`src/renderers/dom/client`和`src/renderers/dom/server`共享的代码位于`src/renderers/dom/shared`。
   同样的, 如果`src/renderers/dom/client`需要和`src/renderers/native`共享部分代码, 则这部分代码存放于 `src/renderers/shared`中。
+- **react-art** art包是一个js库，用来制作矢量图，其输出结果可使用于Canvas，SVG和VML中。
+- **react-dom** dom包作为dom和react服务器渲染器的进入点，要和react包进行配对。
+- **react-is**  这个包用于测试元素是否为特定的react元素类型。
+- **react-reconciler** 这是一个实验包，用于创造一般的react渲染器。（接口尚不稳定，使用时风险自行承担）
+- **react-renderer** 
+  1.react-native-renderer
+  2.react-noop-renderer
+  3.react-test-renderer
 
 ## scripts
 该文件夹存放的是 React 提供的额外功能的实现文件。
