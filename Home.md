@@ -4,6 +4,8 @@ By [Li Yihan](https://github.com/liyihann), [Cao Zixuan](https://github.com/caoz
 
 ## Abstract	[>](https://github.com/liyihann/react/wiki/01.Abstract)
 
+React is a declarative, efficient, and flexible JavaScript library for building user interfaces which lets developers compose complex UIs from components. It was first created for the development of Facebook. Lately it was found easy and convenient to use so that it had its first initial public release. And in this document, we will take a look at React from the shallower to the deeper. At first, we will show the Stakeholders of React. Then we discuss the development view which outlines how React is developed and the architecture of React. Functional view talks about the functionalities while Performance is also discussed using code tools. At last, the whole process of React evolution is stated in the last part of the article.
+
 ## Introduction	[>](https://github.com/liyihann/react/wiki/02.Introduction)
 
 Raised in F8 by Facebook in 2014, React is an open-source JavaScript library for building user interfaces in Web Programming. React is commonly used in the development of UI, which focuses on the View part in the traditional MVC Model. It is narrow in scope and tightly focused. It's known for three features —— declarative, component-based and applicable in a wide range of fields.
